@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubemind</title>
+<meta name="description" content="Cubemind: parçaları kaybolan 3D küp hafıza oyunu. A tempo-based 3D cube memory game for Android.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Wallpoet&display=swap">
+<style>
+:root{ --bg:#F0F0F0; --card:#FFFFFF; --ink:#1B2333; --muted:#5B6577; --cube:#3A78E6; --cube-deep:#2559C4; color-scheme:light; }
+@media (prefers-color-scheme: dark){ :root{ --bg:#0F172A; --card:#1E293B; --ink:#E5E9F0; --muted:#94A3B8; --cube:#5B8DEF; --cube-deep:#3A78E6; color-scheme:dark; } }
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Play",system-ui,sans-serif;display:flex;align-items:center;justify-content:center}
+.wrap{max-width:560px;width:100%;padding:40px 16px;text-align:center}
+h1{font:400 clamp(52px,17vw,96px)/.92 "Wallpoet","Play",sans-serif;letter-spacing:.03em;margin:0 0 18px}
+h1 span,h1 em{display:block}
+h1 em{font-style:normal;color:var(--cube);letter-spacing:.183em;margin-right:-.183em}
+p{margin:6px 0;color:var(--muted)}
+.links{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.links a{display:block;text-decoration:none;font:700 15px/1 "Play",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:16px 18px;
+  color:var(--ink);background:var(--card);
+  clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
+.links a.main{background:var(--cube);color:#fff}
+footer{margin-top:32px;font-size:13px;color:var(--muted)}
+footer a{color:var(--cube)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 aria-label="Cubemind"><span>CUBE</span><em>MIND</em></h1>
+  <p>Küp gelir, parçalar bir anlığına kaybolur. Hangileri gitmişti?</p>
+  <p lang="en">A cube appears, pieces vanish for a moment. Which ones were gone?</p>
+  <nav class="links">
+    <a class="main" href="gizlilik.html">Gizlilik Politikası</a>
+    <a href="gizlilik.html#en" lang="en">Privacy Policy</a>
+    <a href="mailto:cubemindgame@gmail.com">İletişim / Contact</a>
+  </nav>
+  <footer>© 2026 Cubemind · <a href="mailto:cubemindgame@gmail.com">cubemindgame@gmail.com</a></footer>
+</div>
+</body>
+</html>
